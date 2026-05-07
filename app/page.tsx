@@ -79,7 +79,7 @@ export default function InteractivePortfolioLanding() {
                 </h1>
 
                 <p className="text-base md:text-lg text-slate-600 leading-relaxed">
-                  Technical Project Manager focused on bridging technology and execution.
+                  Technical Product Manager focused on bridging technology and execution.
                 </p>
               </div>
 
